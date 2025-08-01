@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="todolist.css">
+    <link rel="icon" href="icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <div class="büyükkutu">
+        <div class="başlık">
+            <h1>TODO LİST</h1>
+        </div>
+        <form id="todoekleform">
+            <input name="girdi" class="inputtodo" id="addtodoinput" placeholder="Todo Giriniz" autocomplete="off"/>
+            <button class="eklebuton" type="submit" id="todoeklebutonu"> TODO EKLE</button>
+        </form>
+        <hr>
+        <div class="todolistall">
+            <h1>TODO LİSTESİ</h1>
+            <input name="girdi" class="inputtodo searchtodo" placeholder="Todo Ara" autocomplete="off"/>
+            <hr>
+            <div class="todoscontainer">
+    
+            </div>
+            <a href=""><button class="silbuton"> TÜM TODOLARI SİL</button></a>
+        </div>
+    </div>
+    <script src="todolist.js"></script>
+</body>
+
+</html>
